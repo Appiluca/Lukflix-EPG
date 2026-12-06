@@ -5,7 +5,7 @@ import io
 
 # HIER IHRE REALEN URLS EINTRAGEN
 URL_LAND1 = "https://www.open-epg.com/files/germany.xml.gz"
-URL_LAND2 = "https://www.open-epg.com/files/switzerland4.xml.gz"
+URL_LAND2 = "https://www.open-epg.com/files/switzerland.xml.gz"
 OUTPUT_FILE = "epg.xml"
 
 def main():
